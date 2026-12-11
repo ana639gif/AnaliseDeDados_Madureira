@@ -31,3 +31,5 @@ df_pedidos  = pd.read_csv('vendas_pedidos.csv')
 df_unido = pd.merge(df_clientes, df_pedidos, on='id_cliente', how='inner')
 print("\nRelatorio com merge:")
 print(df_unido[['nome', 'data_pedido', 'valor_total']].head())
+
+
